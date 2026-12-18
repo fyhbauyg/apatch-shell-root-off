@@ -59,7 +59,7 @@ if *uid == 0 || *uid == 2000 {
 
 ## 安装
 
-推荐在 [Releases](../../releases/latest) 下载 `shellrootoff_v1.0.zip`，然后在
+推荐在 [Releases](https://github.com/fyhbauyg/apatch-shell-root-off/releases/latest) 下载 `shellrootoff_v1.0.zip`，然后在
 APatch 管理器的“模块”页面安装并重启。
 
 也可以在 root shell 中执行：
