@@ -1,0 +1,6 @@
+id=shellrootoff
+name=Shell Root Off (APatch)
+version=v1.0
+versionCode=1
+author=congge
+description=Revokes APatch/KernelPatch SU from Android shell UID 2000 at boot. Does not touch SSH, Sui app grants, ADB root, or package_config.
